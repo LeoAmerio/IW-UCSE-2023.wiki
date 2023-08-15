@@ -13,3 +13,36 @@
       * Padre/Madre: El principal usuario que nos encontramos en este tipo de sitios es el padre/madre que busca una solucion facil y rapida, teniendo en cuenta que por lo general cuentan con tiempo limitado la mayor parte del tiempo, para poder acceder a un turno medico para ellos o sus hijos sin tener que acudir al lugar o llamar ( lo que en ocaciones tambien incurre en una perdida de tiempo innecesaria ) solo para agendar una fecha.
       * Joven Adulto: Persona de 16 17 años en adelante que busca comenzar a independizarse de sus padres y hacerse cargo de sus asuntos personales de forma autonoma
       * Adulto mayor: Este tipo de perfil por lo general tiende a tener dificultades de movimiento, por lo cual evitar tramites innecesarios es crucial para ellos.
+
+### Escenario de Uso 1: Agendar una cita médica de forma rápida y conveniente
+_Necesidad:_ Un padre/madre joven que necesita programar una cita médica para su hijo que está enfermo y no desea perder tiempo llamando por teléfono o yendo personalmente al consultorio.
+_**Pasos para Resolver la Necesidad:**_
+1. Ingresar a la página web del sitio de gestión médica.
+2. Iniciar sesión con las credenciales de usuario.
+3. En la vista principal, seleccionar la opción de "Agendar Cita".
+4. Elegir el médico que se necesita visitar, basado en la especialidad y disponibilidad.
+5. Seleccionar la fecha y hora deseada para la cita, visualizando las opciones disponibles en el calendario.
+6. Confirmar la cita y recibir una notificación de confirmación por correo electrónico o mensaje de texto.
+7. En caso de emergencia, tener acceso instantáneo a la información médica previa del paciente para compartir con el médico en la consulta.
+
+### Escenario de Uso 2: Gestión de turnos y consultas por parte de un asistente/secretario
+_Necesidad:_ Un asistente/secretario de un médico necesita administrar y coordinar las citas y consultas de múltiples pacientes y médicos de manera eficiente.
+_Pasos para Resolver la Necesidad:_
+1. Ingresar al sitio de gestión médica con las credenciales de asistente/secretario.
+2. Acceder a la vista general de médicos asignados al asistente.
+3. Visualizar las citas programadas para cada médico y su disponibilidad.
+4. Asignar nuevos turnos a los pacientes, seleccionando al médico y una hora disponible.
+5. Reagendar o modificar una cita existente según la solicitud del paciente o del médico.
+6. Cancelar una cita si es necesario, con la opción de notificar al paciente automáticamente.
+7. Actualizar el historial de consultas y tratamientos del paciente después de cada visita.
+
+### Escenario de Uso 3: Acceso simplificado a historiales clínicos para adultos mayores
+_Necesidad:_ Un adulto mayor con dificultades de movimiento y que necesita un seguimiento médico regular busca acceder a su historial clínico y agendar citas sin tener que desplazarse físicamente.
+_Pasos para Resolver la Necesidad:_
+1. Abrir el navegador y acceder al sitio web de gestión médica.
+2. Iniciar sesión en la cuenta personal del paciente.
+3. Visualizar la lista de citas programadas y recordatorios de consultas.
+4. Acceder al historial clínico completo, incluyendo diagnósticos, tratamientos anteriores y resultados de exámenes.
+5. Agendar nuevas citas médicas eligiendo un médico y una fecha conveniente.
+6. Solicitar asistencia si se enfrenta a dificultades técnicas a través de la función de soporte en línea.
+7. Tener la tranquilidad de que en caso de emergencia, los médicos tendrán acceso rápido a su historial clínico y podrán brindar el tratamiento adecuado.
