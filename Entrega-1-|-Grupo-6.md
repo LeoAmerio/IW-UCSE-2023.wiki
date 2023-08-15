@@ -1,5 +1,5 @@
 
-### 1. El proyecto 
+### 1. El Proyecto 
 Este proyecto trata de un sitio web de gestion para medicos y sus asistentes, donde cada medico podra tener una propia cuenta donde vera todos sus pacientes y podra acceder de manera mas rapida a sus historiales clinicos. Y para los asistentes/secretarios podran ver una vista general de los medicos con los que trabaja para poder realizar distintas acciones como asignar un turno a un paciente con un medico, mover la fecha de una consulta o dar de baja un turno. La principal motivacion de este proyecto es poder acercar una solucion digital a un mundo que aun en gran parte se moviliza a lapiz y papel y llamadas telefonicas ademas de agilizar el acceso a la informacion en caso de emergencias.
 
 ### 2. Analisis Competitivo
