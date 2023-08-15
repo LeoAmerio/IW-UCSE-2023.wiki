@@ -9,12 +9,14 @@ Este proyecto trata de un sitio web de gestion para medicos y sus asistentes, do
 
 > [Doctoralia](https://www.doctoraliar.com/): Muy buena UI, muy similar a docturno, contiene un mapa completo con las ubicaciones de los medicos y en cuanto a la vista de perfil de medico o centro medico contiene la mejor de los 3 casos analizados, muy completo perfil, aparentemente personalizable donde uno puede encontrar desde la experiencia de un medico, reseñas de otros pacientes ( incluida una valoracion echa por otros especialistas ), direcciones en caso de haber mas de una, y reservas online. Aunque cuanta con el mismo defecto de que los perfiles no cuentan con boton de volver atras, ademas que cada ves que la pagina se recarga muestra un recuadro azul, cuyas opciones dentro son opcionales y se puede cerrar, esto se torna molesto si se recarga reiteradas veces la pagina ( podria ocurrir al querer ingresar a 3 perfiles y volver al inicio ) y muestra la paginacion a partir de 18 medicos, lo cual se podria considerar excesivo dado el tamaño que ocupa la carta de cada medico y el scroll largo que genera hasta llegar al paginador, que tampoco permite mostrar cantidad de medicos por pagina que quiere ver, parece ser un numero fijo. 
 
-3. * **Clases de usuarios:** La aplicacion es apuntada a un publico bastante general que a partir de una edad aproximada de 17/18 años hasta edades ya muy adultas. 
+### 3.
+* **Clases de usuarios:** La aplicacion es apuntada a un publico bastante general que a partir de una edad aproximada de 17/18 años hasta edades ya muy adultas. 
    * **Perfiles de Usuarios:** 
       * Padre/Madre: El principal usuario que nos encontramos en este tipo de sitios es el padre/madre que busca una solucion facil y rapida, teniendo en cuenta que por lo general cuentan con tiempo limitado la mayor parte del tiempo, para poder acceder a un turno medico para ellos o sus hijos sin tener que acudir al lugar o llamar ( lo que en ocaciones tambien incurre en una perdida de tiempo innecesaria ) solo para agendar una fecha.
       * Joven Adulto: Persona de 16 17 años en adelante que busca comenzar a independizarse de sus padres y hacerse cargo de sus asuntos personales de forma autonoma
       * Adulto mayor: Este tipo de perfil por lo general tiende a tener dificultades de movimiento, por lo cual evitar tramites innecesarios es crucial para ellos.
 
+### 4.
 ### Escenario de Uso 1: Agendar una cita médica de forma rápida y conveniente
 _Necesidad:_ Un padre/madre joven que necesita programar una cita médica para su hijo que está enfermo y no desea perder tiempo llamando por teléfono o yendo personalmente al consultorio.
 _**Pasos para Resolver la Necesidad:**_
